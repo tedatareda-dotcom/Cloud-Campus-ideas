@@ -24,3 +24,12 @@ We propose a shared cloud space for university course materials.
 - Easy access to study materials.
 - Better organization of files.
 - Saves students time and effort.
+
+ ## Weekly Folder Organization Guidelines
+
+To keep course materials organized:
+
+- Create a separate folder for each week.
+- Upload lecture files into the correct weekly folder.
+- Use clear and descriptive file names.
+- Keep all course materials organized and easy to find.
